@@ -16,6 +16,10 @@ The line below packs all three concrete observations the brief names —
 pulling the tides, watching Earth's lights blink on, the one species that
 started staring back — and lands on a sting: after four billion years of
 being watched, humanity's reply was to plant a flag in the Moon and leave.
+
+Revision note: the gate validation below deliberately checks the line
+before any write, so a bad line fails loudly instead of producing a
+partial entry file.
 """
 
 from __future__ import annotations
